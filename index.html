@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#008180">
+<!-- 活动网址设置：把正式站点的完整 https:// 链接贴入下一行的 content 引号内；留空则显示 QR CODE。 -->
+<meta name="ai98-site-url" content="https://jhin2077.github.io/ai-personality-98/">
+<title>AI 人格鉴定中心 · Personality 98</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="desktop">
+<nav class="shortcuts" aria-label="桌面快捷方式">
+<button data-action="home"><i data-ico="computer"></i><span>鉴定中心</span></button>
+<button data-action="gallery"><i data-ico="folder"></i><span>人格图鉴</span></button>
+<button data-action="sound"><i data-ico="speaker"></i><span>声音设置</span></button>
+</nav>
+<section class="window" id="window" aria-label="AI 人格鉴定中心">
+<header class="titlebar"><div><i data-ico="computer"></i><strong>人格鉴定中心.exe</strong></div><div class="controls"><button data-action="minimize" aria-label="最小化">_</button><button data-action="maximize" aria-label="切换窗口大小">□</button><button data-action="help" aria-label="帮助">?</button></div></header>
+<nav class="menubar" aria-label="应用菜单"><button data-action="gallery">图鉴<span>(A)</span></button><button data-action="sound" class="soundlabel">声音<span>(S)</span></button><button data-action="help">帮助<span>(H)</span></button></nav>
+<div id="screen" tabindex="-1" class="screen"><div class="boot">正在载入人格鉴定程序…</div></div>
+<footer class="winstatus"><span id="status" aria-live="polite">正在初始化…</span><span class="statusmode">PERSONALITY 98</span><i></i></footer>
+</section>
+</main>
+<div id="startmenu" class="startmenu bevel" hidden><b>PERSONALITY 98</b><div><button data-action="home"><i data-ico="computer"></i>鉴定中心</button><button data-action="gallery"><i data-ico="folder"></i>人格图鉴</button><button data-action="sound"><i data-ico="speaker"></i>切换声音</button><button data-action="help"><i data-ico="help"></i>使用帮助</button></div></div>
+<footer class="taskbar"><button class="start bevel" data-action="start" aria-expanded="false"><i data-ico="flag"></i>开始</button><div class="divider"></div><button class="task" data-action="home"><i data-ico="computer"></i>人格鉴定中心</button><div class="tray"><button data-action="sound" aria-label="切换声音"><i data-ico="speaker"></i></button><time id="time"></time></div></footer>
+<dialog id="dialog" class="dialog bevel"><div class="titlebar"><strong id="dialogtitle"></strong><button class="dialogclose" data-action="close" aria-label="关闭">×</button></div><div id="dialogbody"></div></dialog>
+<noscript>请启用 JavaScript 来运行人格鉴定程序。</noscript>
+<script src="data.js"></script><script src="art.js"></script><script src="invite.js"></script><script src="app.js"></script>
+</body></html>
